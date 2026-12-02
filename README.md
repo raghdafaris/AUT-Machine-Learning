@@ -41,12 +41,6 @@ Every project that used to live in this repository now has **its own repository*
 |---|---|---|
 | [perceptron-quadratic-feature-transform](https://github.com/raghdafaris/perceptron-quadratic-feature-transform) | Perceptron from scratch; quadratic features turn a linear model into a curved boundary | Python |
 
-## Applied / production
-
-| Project | What it shows | Language |
-|---|---|---|
-| [iot-machine-kpi-pipeline](https://github.com/raghdafaris/iot-machine-kpi-pipeline) | Arduino Cloud sensor data → machine states, cycle counts, OEE → Grafana Loki; Docker + cron | Python |
-
 ## Research: outlier detection for big data
 
 | Project | What it shows | Language |
